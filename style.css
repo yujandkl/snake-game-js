@@ -1,0 +1,16 @@
+body {
+    margin: 0;
+    padding: 0;
+    display: flex;          /* Use Flexbox */
+    justify-content: center; /* Center horizontally */
+    align-items: center;     /* Center vertically */
+    height: 100vh;          /* Full viewport height */
+    background-color: #222; /* Dark background for game contrast */
+    overflow: hidden;       /* Prevent scrollbars */
+}
+
+#canvas {
+    background-color: #085528; /* Snake board color */
+    box-shadow: 0 0 20px rgba(39, 233, 9, 0.5); /* Optional: makes it pop */
+    border: 2px solid #555;
+}
