@@ -28,7 +28,6 @@ The player controls the snake using WASD or arrow keys, collects food to grow lo
 
 ## 📂 Project Structure
 snake-game/
-│
 ├── index.html
 ├── style.css
 └── script.js
@@ -50,6 +49,12 @@ snake-game/
 - Implementing collision detection logic
 - Preventing instant reverse direction bugs
 - Using `localStorage` to persist high scores
+
+---
+
+## 🙏 Acknowledgements
+
+Development included AI-assisted debugging and implementation suggestions.
 
 ---
 
